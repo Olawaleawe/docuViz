@@ -2,6 +2,11 @@
 
 This is a new submission.
 
+## Test environments
+
+* Ubuntu 24.04, R 4.5.3
+* Windows (win-builder), R 4.6.2 and R-devel
+
 ## Notes for the reviewers
 
 * Words that a spell checker may flag in DESCRIPTION are proper names (Mihalcea,

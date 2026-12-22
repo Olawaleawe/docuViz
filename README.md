@@ -18,6 +18,13 @@ Some features use optional packages. To install all of them:
 install.packages("docuViz", dependencies = TRUE)
 ```
 
+The development version is on GitHub:
+
+```r
+# install.packages("remotes")
+remotes::install_github("Olawaleawe/docuViz")
+```
+
 ## One command
 
 ```r

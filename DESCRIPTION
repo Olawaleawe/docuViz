@@ -21,6 +21,8 @@ Description: Reads documents in many formats, including 'PDF', 'Word',
     analyses and plots. English, Portuguese, French, Spanish and German are
     supported throughout, and other languages in part.
 License: GPL (>= 3)
+URL: https://github.com/Olawaleawe/docuViz
+BugReports: https://github.com/Olawaleawe/docuViz/issues
 Encoding: UTF-8
 Language: en-GB
 Depends: R (>= 4.1.0)

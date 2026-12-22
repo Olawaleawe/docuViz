@@ -23,6 +23,14 @@ No function sends text over the internet. The only function that can use a
 language model is [doc_ai()] (and [doc_ask()] when a model is supplied), and
 then only through a function that you provide.
 }
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/Olawaleawe/docuViz}
+  \item Report bugs at \url{https://github.com/Olawaleawe/docuViz/issues}
+}
+
+}
 \author{
 \strong{Maintainer}: Olushina Olawale Awe \email{olawaleawe@gmail.com} (\href{https://orcid.org/0000-0002-0442-4519}{ORCID}) [copyright holder]
 
