@@ -1,0 +1,11 @@
+LITERACIA ESTATÍSTICA NA VIDA PÚBLICA
+
+Este texto curto foi escrito como exemplo para o pacote docuViz. Os cidadãos encontram dados todos os dias nas notícias, nos relatórios de saúde e nos debates públicos. A literacia estatística ajuda as pessoas a interpretar esses dados com confiança.
+
+DADOS E GRÁFICOS
+
+Os gráficos são úteis porque mostram padrões rapidamente. No entanto, um gráfico com uma escala cortada pode enganar os leitores. Bons gráficos têm rótulos claros, escalas honestas e uma fonte visível. A incerteza dos dados também deve ser comunicada de forma simples.
+
+ENSINO
+
+Os professores podem usar dados reais sobre transporte, clima ou saúde. Os estudantes aprendem melhor quando participam de uma investigação completa, desde a pergunta até a conclusão. Muitos professores têm dificuldades porque falta tempo para preparar novos materiais. O apoio aos professores é, portanto, muito importante para o sucesso do ensino.

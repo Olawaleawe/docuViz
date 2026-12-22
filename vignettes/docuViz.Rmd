@@ -1,0 +1,180 @@
+---
+title: "Getting started with docuViz"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Getting started with docuViz}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>", fig.width = 7,
+                      fig.height = 4.4, dpi = 72, out.width = "100%")
+```
+
+docuViz turns a document into statistics, charts, a report and a dashboard.
+This vignette follows one article from file to report, and then looks at data
+files, collections of documents and extensions.
+
+```{r}
+library(docuViz)
+```
+
+## Everything at once
+
+`doc_auto()` does the whole job. It writes a report to a temporary folder, or
+to `output_dir` if you name one.
+
+```{r, eval = FALSE}
+doc_auto("my_document.pdf", output_dir = "results")
+```
+
+The rest of this vignette shows the steps behind that command.
+
+## Read a document
+
+The package includes a few small documents. `doc_example()` lists them.
+
+```{r}
+doc_example()
+article <- doc_read(doc_example("article.docx"))
+article
+```
+
+`doc_extract()` returns the parts of a document, such as its headings and
+tables.
+
+```{r}
+doc_extract(article, "headings")$text
+doc_extract(article, "tables")[[1]]
+```
+
+## Analyse it
+
+`doc_analyse()` runs every analysis that suits the document.
+
+```{r}
+res <- doc_analyse(article, topics = 3)
+summary(res)
+```
+
+Each result is an ordinary data frame or list, so you can use it in your own
+code.
+
+```{r}
+head(res$frequency, 5)
+res$topics
+```
+
+## Look at it
+
+`doc_visualise()` draws one plot by name, or all of them if you name none.
+`doc_plot_types()` lists the names.
+
+```{r}
+doc_visualise(res, "wordcloud")
+doc_visualise(res, "dispersion", top = 10)
+```
+
+```{r, fig.height = 5}
+doc_visualise(res, "network")
+```
+
+The plots are 'ggplot2' objects, so you can change them.
+
+```{r}
+doc_visualise(res, "sentiment_parts") +
+  ggplot2::labs(title = "Tone of each section")
+```
+
+## Check the sentiment words
+
+Sentiment scores count favourable and unfavourable words. They know nothing
+about your subject, so look at the words before you trust the scores.
+
+```{r}
+head(res$sentiment$words, 5)
+```
+
+In a text about statistics, "uncertainty" is a technical term. Give it the
+value zero and repeat the analysis.
+
+```{r}
+lexicon <- rbind(doc_lexicon("en"),
+                 data.frame(word = "uncertainty", value = 0))
+adapted <- doc_sentiment(article, lexicon = lexicon)
+res$sentiment$summary
+adapted$summary
+```
+
+## Analyse a data file
+
+Tables are summarised as data. A column of free text, such as the comments in
+this simulated survey, is analysed as text as well.
+
+```{r}
+survey <- doc_analyse(doc_example("survey.csv"), topics = FALSE)
+survey$data[[1]]$columns[, c("column", "type", "missing", "mean")]
+```
+
+```{r}
+doc_visualise(survey, "data_numeric")
+```
+
+## Compare documents
+
+Give several files, or a folder, to compare them.
+
+```{r}
+files <- c(doc_example("article.docx"), doc_example("notes.md"),
+           doc_example("report.html"))
+cmp <- doc_compare(files)
+cmp
+```
+
+```{r, fig.height = 5}
+doc_wordcloud(files, by = "document", weight = "tfidf", top = 20)
+```
+
+## Ask a question
+
+`doc_ask()` finds the passages that match a question. Nothing leaves your
+computer unless you supply a language model.
+
+```{r}
+doc_ask(article, "Which obstacles do teachers face?", n = 1)
+```
+
+## Share the results
+
+```{r, eval = FALSE}
+doc_report(res, "report.html")   # or .pdf, .docx, .pptx
+doc_dashboard(res)
+```
+
+HTML and PDF reports need no other software. Word and PowerPoint reports use
+the 'officer' package.
+
+## Add your own method
+
+`doc_register()` adds a reader, an analysis or a plot to the current session.
+A registered plot also appears in reports.
+
+```{r}
+doc_register("plot", "word_length", function(x) {
+  words <- x$tokens$token[!x$tokens$stopword]
+  ggplot2::ggplot(data.frame(n = nchar(words)), ggplot2::aes(n)) +
+    ggplot2::geom_bar(fill = "#257de0") +
+    ggplot2::labs(title = "Word length", x = "Letters", y = "Words") +
+    theme_docuviz()
+})
+doc_visualise(res, "word_length")
+doc_unregister("plot", "word_length")
+```
+
+## Limits to keep in mind
+
+* The structure of a PDF is inferred from its layout. Check headings and tables
+  before you rely on them.
+* Topic models are aids to reading. Try several values of `topics`.
+* Readability formulas need at least about 100 words.

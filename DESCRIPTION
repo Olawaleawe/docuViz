@@ -1,0 +1,34 @@
+Package: docuViz
+Type: Package
+Title: Automated Document Analytics and Visualisation
+Version: 1.0.0
+Authors@R: person("Olushina Olawale", "Awe", email = "olawaleawe@gmail.com",
+    role = c("aut", "cre", "cph"),
+    comment = c(ORCID = "0000-0002-0442-4519"))
+Description: Reads documents in many formats, including 'PDF', 'Word',
+    'PowerPoint', 'OpenDocument', 'EPUB', 'HTML', 'Markdown', plain text,
+    'CSV' and 'Excel', and turns them into text statistics, charts, word
+    clouds, networks, reports and an interactive dashboard with a single
+    command. Text is analysed with readability measures, lexical richness,
+    term weighting, keyword extraction by the method of Rose et al. (2010)
+    <doi:10.1002/9780470689646.ch1>, graph-based ranking by the method of
+    Mihalcea and Tarau (2004) <https://aclanthology.org/W04-3252/>, topic
+    models fitted by non-negative matrix factorisation as in Lee and Seung
+    (1999) <doi:10.1038/44565>, lexicon-based sentiment scores and word
+    co-occurrence networks. Tables and data files are recognised and
+    summarised statistically instead of being treated as text. Collections
+    of documents can be compared, and users can register their own readers,
+    analyses and plots. English, Portuguese, French, Spanish and German are
+    supported throughout, and other languages in part.
+License: GPL (>= 3)
+Encoding: UTF-8
+Language: en-GB
+Depends: R (>= 4.1.0)
+Imports: ggplot2 (>= 3.4.0), grDevices, grid, igraph (>= 1.3.0), pdftools (>= 3.0.0), stats, stopwords, stringi,
+    tools, utils, xml2
+Suggests: bslib (>= 0.5.0), knitr, officer, plotly, readxl, rmarkdown, shiny,
+    slam, SnowballC, spelling, stm, striprtf, syuzhet, tesseract, testthat (>= 3.0.0),
+    topicmodels, wordcloud2
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0

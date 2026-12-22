@@ -1,0 +1,241 @@
+"id","date","country","role","hours_per_week","confidence","test_score","comment"
+1,"2025-03-03","Brazil","Student",5.7,68,64,"The pace was too fast for beginners but the project was worth the effort."
+2,"2025-03-03","Senegal","Teacher",2.2,62,65,
+3,"2025-03-03","Brazil","Teacher",1,36,47,"The internet connection failed during the online session."
+4,"2025-03-03","Nigeria","Teacher",3,36,40,
+5,"2025-03-03","Brazil","Student",5.6,75,69,"The charts lesson improved my confidence with data but the project was worth the effort."
+6,"2025-03-04","Germany","Student",7.1,70,64,"Good explanations and a friendly learning community for people who are new to statistics."
+7,"2025-03-04","Senegal","Teacher",3.6,52,34,
+8,"2025-03-04","Germany","Student",3.3,65,60,
+9,"2025-03-04","Germany","Teacher",3.5,81,69,"I enjoyed the practical exercises with real data but the project was worth the effort."
+10,"2025-03-04","Nigeria","Student",,60,62,
+11,"2025-03-04","Germany","Student",2.2,61,52,
+12,"2025-03-05","Brazil","Researcher",8.1,59,71,"I was confused by the lesson on probability but the project was worth the effort."
+13,"2025-03-05","Brazil","Student",5.9,71,59,"Some technical words were never explained properly during the group work."
+14,"2025-03-05","Nigeria","Teacher",4.9,46,70,
+15,"2025-03-05","Nigeria","Teacher",2.7,34,35,"The internet connection failed during the online session."
+16,"2025-03-05","Germany","Teacher",4.1,76,76,"The software installation was difficult and slow for people who are new to statistics."
+17,"2025-03-05","Senegal","Teacher",4,68,85,"The charts lesson improved my confidence with data especially in the second week."
+18,"2025-03-06","Nigeria","Teacher",9,94,83,"The examples were clear and very useful for my work but the project was worth the effort."
+19,"2025-03-06","Senegal","Teacher",,87,83,
+20,"2025-03-06","Senegal","Teacher",9.4,76,73,"Excellent course and helpful teachers but the project was worth the effort."
+21,"2025-03-06","Brazil",,4.5,67,69,"I enjoyed the practical exercises with real data for people who are new to statistics."
+22,"2025-03-06","Senegal","Researcher",6,59,70,
+23,"2025-03-06","Brazil","Student",9.3,100,79,"I enjoyed the practical exercises with real data."
+24,"2025-03-07","Nigeria","Teacher",3.2,56,50,"The internet connection failed during the online session during the group work."
+25,"2025-03-07","Brazil","Student",4.1,64,53,"The examples were clear and very useful for my work."
+26,"2025-03-07","Senegal","Student",5.2,49,62,"Some technical words were never explained properly especially in the second week."
+27,"2025-03-07","Brazil","Teacher",4.8,70,73,"The examples were clear and very useful for my work but the project was worth the effort."
+28,"2025-03-07","Germany","Teacher",7.5,92,80,"Good explanations and a friendly learning community especially in the second week."
+29,"2025-03-07","Germany","Student",5.9,74,64,"I enjoyed the practical exercises with real data during the group work."
+30,"2025-03-07","Germany","Student",2.5,52,41,
+31,"2025-03-07","Germany","Teacher",4.6,81,82,"The pace was too fast for beginners and I would like more examples."
+32,"2025-03-07","Nigeria","Teacher",7.9,89,78,
+33,"2025-03-07","Senegal","Student",9.1,95,96,"Good explanations and a friendly learning community."
+34,"2025-03-08","Germany","Student",9.5,100,100,
+35,"2025-03-08","Nigeria","Student",10.3,98,100,"The charts lesson improved my confidence with data."
+36,"2025-03-09","Nigeria","Researcher",8.4,100,85,"The examples were clear and very useful for my work but the project was worth the effort."
+37,"2025-03-10","Nigeria","Teacher",2.7,57,70,"Excellent course and helpful teachers but the project was worth the effort."
+38,"2025-03-10","Senegal","Student",6.2,84,74,
+39,"2025-03-10","Senegal","Researcher",3.5,67,69,
+40,"2025-03-10","Nigeria","Teacher",3.6,66,67,
+41,"2025-03-10","Germany","Student",,61,66,
+42,"2025-03-10","Nigeria","Student",1.7,51,55,"I can now explain uncertainty to my students for people who are new to statistics."
+43,"2025-03-10","Germany","Student",5.5,47,59,"Excellent course and helpful teachers especially in the second week."
+44,"2025-03-11","Germany","Researcher",3,46,59,"I was confused by the lesson on probability but the project was worth the effort."
+45,"2025-03-11","Senegal","Student",7.4,100,72,
+46,"2025-03-11","Brazil","Student",3.4,78,70,
+47,"2025-03-11","Nigeria","Student",4.7,63,69,
+48,"2025-03-11","Brazil","Teacher",2.4,24,41,
+49,"2025-03-11","Germany","Student",2.1,41,50,"I was confused by the lesson on probability but the project was worth the effort."
+50,"2025-03-12","Nigeria","Student",3.9,43,68,"I enjoyed the practical exercises with real data especially in the second week."
+51,"2025-03-12","Senegal","Teacher",4.2,43,52,
+52,"2025-03-12","Senegal","Student",3.8,69,69,
+53,"2025-03-13","Brazil","Teacher",16.9,100,100,"I can now explain uncertainty to my students especially in the second week."
+54,"2025-03-13","Nigeria","Teacher",4.7,80,97,"I can now explain uncertainty to my students during the group work."
+55,"2025-03-13","Nigeria","Teacher",5.7,55,56,
+56,"2025-03-13","Brazil","Researcher",4.4,51,68,"There was not enough time to finish the exercises but the project was worth the effort."
+57,"2025-03-13","Brazil","Student",8.1,90,96,"Excellent course and helpful teachers for people who are new to statistics."
+58,"2025-03-14","Nigeria","Researcher",2.6,65,57,
+59,"2025-03-15","Brazil","Teacher",7.8,79,90,"I can now explain uncertainty to my students and I would like more examples."
+60,"2025-03-15","Senegal","Student",5.7,59,70,"I enjoyed the practical exercises with real data for people who are new to statistics."
+61,"2025-03-16","Brazil","Student",1,64,71,
+62,"2025-03-16","Germany","Teacher",8.6,100,77,
+63,"2025-03-16","Germany","Student",12.5,100,90,"I can now explain uncertainty to my students especially in the second week."
+64,"2025-03-16","Germany","Researcher",5.9,79,73,
+65,"2025-03-16","Nigeria","Teacher",6.4,60,67,"Excellent course and helpful teachers but the project was worth the effort."
+66,"2025-03-16","Nigeria","Researcher",4.8,42,52,"Some technical words were never explained properly but the project was worth the effort."
+67,"2025-03-16","Brazil","Student",8.8,100,91,"I enjoyed the practical exercises with real data for people who are new to statistics."
+68,"2025-03-17","Germany","Student",4.5,66,72,"The software installation was difficult and slow but the project was worth the effort."
+69,"2025-03-17","Germany","Researcher",3.1,46,62,
+70,"2025-03-17","Senegal","Student",3.3,73,85,"The charts lesson improved my confidence with data."
+71,"2025-03-17","Germany","Student",2.2,43,56,"There was not enough time to finish the exercises but the project was worth the effort."
+72,"2025-03-18","Senegal","Researcher",3.8,54,49,"I can now explain uncertainty to my students during the group work."
+73,"2025-03-18","Germany","Teacher",8.2,88,72,
+74,"2025-03-18","Brazil","Teacher",3.3,41,63,
+75,"2025-03-19","Germany","Student",,62,62,"The examples were clear and very useful for my work but the project was worth the effort."
+76,"2025-03-19","Nigeria","Student",7.7,69,76,"I can now explain uncertainty to my students."
+77,"2025-03-19","Senegal","Student",3.3,69,71,
+78,"2025-03-19","Nigeria","Teacher",6.1,75,80,"Good explanations and a friendly learning community especially in the second week."
+79,"2025-03-20","Brazil","Student",9.8,89,83,
+80,"2025-03-20","Nigeria","Student",4.8,79,72,"The pace was too fast for beginners and I would like more examples."
+81,"2025-03-20","Brazil","Researcher",2.3,50,59,"Excellent course and helpful teachers."
+82,"2025-03-20","Brazil","Teacher",8.5,82,74,"Some technical words were never explained properly for people who are new to statistics."
+83,"2025-03-21","Germany","Teacher",2.1,51,53,
+84,"2025-03-21","Nigeria","Teacher",3.5,50,51,
+85,"2025-03-21","Germany","Student",2,50,45,"I was confused by the lesson on probability."
+86,"2025-03-21","Nigeria","Teacher",7.4,89,86,"The internet connection failed during the online session during the group work."
+87,"2025-03-21","Senegal","Student",2.1,52,60,
+88,"2025-03-21","Germany","Teacher",3.9,77,74,
+89,"2025-03-21","Nigeria","Student",4.4,56,64,
+90,"2025-03-22","Brazil","Student",11.4,97,93,
+91,"2025-03-22","Germany","Teacher",2.2,65,62,"The charts lesson improved my confidence with data."
+92,"2025-03-22","Nigeria","Student",4.6,50,43,
+93,"2025-03-22","Senegal","Student",6.8,60,77,
+94,"2025-03-22","Nigeria","Student",,70,83,
+95,"2025-03-23","Brazil","Teacher",3.3,52,65,"I can now explain uncertainty to my students especially in the second week."
+96,"2025-03-23","Brazil","Student",5.5,57,68,"I was confused by the lesson on probability and I would like more examples."
+97,"2025-03-23","Senegal","Student",3.2,45,54,"The internet connection failed during the online session but the project was worth the effort."
+98,"2025-03-23","Nigeria","Teacher",2.4,60,57,"Some technical words were never explained properly for people who are new to statistics."
+99,"2025-03-24","Brazil","Teacher",7.1,69,74,"I was confused by the lesson on probability especially in the second week."
+100,"2025-03-25","Germany","Student",4.3,61,59,"There was not enough time to finish the exercises for people who are new to statistics."
+101,"2025-03-25","Brazil","Student",3,46,60,"The software installation was difficult and slow and I would like more examples."
+102,"2025-03-25","Nigeria","Researcher",3.9,64,69,"The software installation was difficult and slow for people who are new to statistics."
+103,"2025-03-25","Nigeria","Teacher",6.1,64,68,
+104,"2025-03-26","Germany","Researcher",4.2,66,64,
+105,"2025-03-26","Nigeria","Student",5.6,63,69,
+106,"2025-03-26","Brazil","Student",6.9,96,94,"The charts lesson improved my confidence with data but the project was worth the effort."
+107,"2025-03-27","Brazil","Student",5.3,72,84,"I enjoyed the practical exercises with real data for people who are new to statistics."
+108,"2025-03-27","Senegal","Teacher",,47,44,"There was not enough time to finish the exercises but the project was worth the effort."
+109,"2025-03-27","Brazil","Student",4.8,80,70,"Excellent course and helpful teachers during the group work."
+110,"2025-03-27","Nigeria","Researcher",6.6,73,89,"Good explanations and a friendly learning community but the project was worth the effort."
+111,"2025-03-27","Brazil","Researcher",1.9,51,53,"There was not enough time to finish the exercises."
+112,"2025-03-28","Germany","Teacher",6.2,87,96,"I can now explain uncertainty to my students but the project was worth the effort."
+113,"2025-03-28","Senegal","Teacher",7.6,84,74,
+114,"2025-03-28","Nigeria","Teacher",7.4,100,100,
+115,"2025-03-28","Brazil","Student",5.3,61,57,"I enjoyed the practical exercises with real data for people who are new to statistics."
+116,"2025-03-28","Nigeria","Teacher",4.4,66,59,
+117,"2025-03-28","Brazil","Student",4,65,68,
+118,"2025-03-28","Germany","Researcher",5.2,75,71,"Good explanations and a friendly learning community and I would like more examples."
+119,"2025-03-28","Brazil","Student",7,86,72,"The examples were clear and very useful for my work."
+120,"2025-03-29","Brazil","Student",5.6,75,64,"The pace was too fast for beginners."
+121,"2025-03-29","Senegal","Student",5.8,56,65,"The examples were clear and very useful for my work."
+122,"2025-03-29","Nigeria","Teacher",7.5,75,66,
+123,"2025-03-30","Germany","Student",2.9,55,68,"I was confused by the lesson on probability during the group work."
+124,"2025-03-30","Nigeria","Student",7,71,85,"The charts lesson improved my confidence with data."
+125,"2025-03-30","Brazil","Student",4.1,64,54,
+126,"2025-03-30","Brazil","Student",8.3,75,61,"There was not enough time to finish the exercises for people who are new to statistics."
+127,"2025-03-30","Nigeria","Teacher",2.6,62,43,"Some technical words were never explained properly during the group work."
+128,"2025-03-30","Germany","Student",5.6,71,78,"The charts lesson improved my confidence with data for people who are new to statistics."
+129,"2025-03-30","Germany","Teacher",5.2,73,62,
+130,"2025-03-31","Brazil","Student",6.1,69,80,
+131,"2025-03-31","Germany","Student",5.7,62,64,
+132,"2025-03-31","Germany","Teacher",7.3,94,75,"Good explanations and a friendly learning community and I would like more examples."
+133,"2025-03-31","Germany","Student",7,67,63,"The pace was too fast for beginners during the group work."
+134,"2025-04-01","Brazil","Student",4.6,54,60,"Some technical words were never explained properly but the project was worth the effort."
+135,"2025-04-01","Nigeria","Student",5,58,81,"I enjoyed the practical exercises with real data for people who are new to statistics."
+136,"2025-04-02","Brazil","Student",4.6,83,81,"The charts lesson improved my confidence with data for people who are new to statistics."
+137,"2025-04-02","Germany","Teacher",5.8,69,56,"The pace was too fast for beginners but the project was worth the effort."
+138,"2025-04-02","Nigeria","Teacher",4.5,75,68,"Excellent course and helpful teachers especially in the second week."
+139,"2025-04-03","Brazil","Student",4.7,53,49,
+140,"2025-04-03","Senegal","Researcher",1.1,39,37,"I was confused by the lesson on probability during the group work."
+141,"2025-04-03","Senegal","Student",,79,85,
+142,"2025-04-03","Senegal","Student",1.3,52,51,"The charts lesson improved my confidence with data for people who are new to statistics."
+143,"2025-04-03","Nigeria","Researcher",2.7,50,65,"The pace was too fast for beginners during the group work."
+144,"2025-04-03","Brazil","Researcher",2.4,59,62,
+145,"2025-04-04","Germany","Teacher",7.1,78,78,
+146,"2025-04-04","Nigeria","Teacher",4.9,67,83,
+147,"2025-04-05","Brazil",,5.9,94,81,"Good explanations and a friendly learning community during the group work."
+148,"2025-04-05","Nigeria","Teacher",8.4,77,81,"I can now explain uncertainty to my students."
+149,"2025-04-05","Nigeria","Student",6,82,100,"The charts lesson improved my confidence with data for people who are new to statistics."
+150,"2025-04-05","Brazil","Student",5.3,79,73,"The internet connection failed during the online session during the group work."
+151,"2025-04-05","Germany","Student",2.9,72,85,"I can now explain uncertainty to my students and I would like more examples."
+152,"2025-04-05","Brazil","Researcher",7.9,85,68,
+153,"2025-04-06","Nigeria","Student",4.5,66,69,
+154,"2025-04-06","Nigeria","Teacher",5.6,70,66,"Some technical words were never explained properly."
+155,"2025-04-06","Germany","Teacher",2.8,61,48,
+156,"2025-04-07","Senegal","Student",9.1,95,84,"Good explanations and a friendly learning community especially in the second week."
+157,"2025-04-07","Brazil","Student",3.4,54,79,
+158,"2025-04-07","Brazil","Student",,78,74,
+159,"2025-04-07","Germany","Teacher",6.5,80,73,"I enjoyed the practical exercises with real data."
+160,"2025-04-07","Senegal","Student",7.8,89,94,
+161,"2025-04-08","Nigeria","Teacher",3.9,90,74,
+162,"2025-04-08","Brazil","Student",4.1,64,67,"The charts lesson improved my confidence with data."
+163,"2025-04-08","Brazil","Teacher",9.5,85,87,"Good explanations and a friendly learning community especially in the second week."
+164,"2025-04-08","Senegal","Student",3.4,61,59,"The examples were clear and very useful for my work during the group work."
+165,"2025-04-09","Germany","Teacher",2.8,50,52,
+166,"2025-04-09","Brazil","Student",9.1,80,96,
+167,"2025-04-09","Nigeria","Teacher",2.6,48,52,"Excellent course and helpful teachers but the project was worth the effort."
+168,"2025-04-10","Brazil","Student",3.9,61,83,"The examples were clear and very useful for my work."
+169,"2025-04-10","Brazil","Teacher",3.6,68,65,"Some technical words were never explained properly and I would like more examples."
+170,"2025-04-10","Germany","Student",6.3,77,74,"I can now explain uncertainty to my students and I would like more examples."
+171,"2025-04-10","Germany","Student",3.5,48,49,"Good explanations and a friendly learning community."
+172,"2025-04-10","Germany","Student",,76,50,"The internet connection failed during the online session during the group work."
+173,"2025-04-10","Brazil","Teacher",7.2,61,50,"There was not enough time to finish the exercises but the project was worth the effort."
+174,"2025-04-10","Senegal","Student",10.9,96,92,"The examples were clear and very useful for my work and I would like more examples."
+175,"2025-04-10","Senegal","Student",4.5,48,50,"The pace was too fast for beginners but the project was worth the effort."
+176,"2025-04-10","Brazil",,8.1,67,86,"I can now explain uncertainty to my students during the group work."
+177,"2025-04-10","Brazil","Teacher",4.7,74,75,"Good explanations and a friendly learning community."
+178,"2025-04-11","Germany","Student",0.9,41,43,
+179,"2025-04-11","Germany","Student",3.1,55,68,
+180,"2025-04-11","Nigeria","Researcher",4.2,67,61,
+181,"2025-04-11","Nigeria","Researcher",6.2,67,71,"Good explanations and a friendly learning community and I would like more examples."
+182,"2025-04-11","Nigeria","Researcher",3.8,57,67,"The pace was too fast for beginners for people who are new to statistics."
+183,"2025-04-11","Brazil","Student",1.1,38,46,
+184,"2025-04-12","Brazil","Student",5.3,63,64,
+185,"2025-04-12","Germany","Student",3.1,44,50,
+186,"2025-04-12","Brazil","Student",3.7,67,63,
+187,"2025-04-12","Nigeria","Student",5.9,77,88,"Excellent course and helpful teachers during the group work."
+188,"2025-04-13","Germany","Student",5.4,59,64,"The examples were clear and very useful for my work especially in the second week."
+189,"2025-04-14","Senegal","Teacher",10.5,100,86,"I enjoyed the practical exercises with real data and I would like more examples."
+190,"2025-04-14","Nigeria","Student",5,63,61,
+191,"2025-04-14","Brazil","Student",4.6,60,54,"The internet connection failed during the online session especially in the second week."
+192,"2025-04-14","Nigeria","Researcher",7.6,63,73,
+193,"2025-04-16","Senegal","Researcher",6.3,73,71,"The software installation was difficult and slow during the group work."
+194,"2025-04-16","Nigeria","Teacher",4.4,52,61,"The charts lesson improved my confidence with data especially in the second week."
+195,"2025-04-16","Germany","Student",5,69,72,"The software installation was difficult and slow especially in the second week."
+196,"2025-04-16","Germany","Student",5.9,73,45,"Some technical words were never explained properly."
+197,"2025-04-16","Brazil","Student",3.4,66,58,"The software installation was difficult and slow for people who are new to statistics."
+198,"2025-04-16","Senegal","Student",3.2,48,74,"I can now explain uncertainty to my students for people who are new to statistics."
+199,"2025-04-17","Nigeria","Teacher",5.7,51,61,"The examples were clear and very useful for my work and I would like more examples."
+200,"2025-04-17","Senegal","Student",2.5,56,57,"Good explanations and a friendly learning community but the project was worth the effort."
+201,"2025-04-17","Brazil","Teacher",4.1,65,71,
+202,"2025-04-17","Germany","Student",4.9,79,80,
+203,"2025-04-17","Brazil","Teacher",4.5,61,52,
+204,"2025-04-17","Germany","Researcher",4.2,67,67,"The pace was too fast for beginners but the project was worth the effort."
+205,"2025-04-17","Senegal","Teacher",3.6,63,71,"The internet connection failed during the online session especially in the second week."
+206,"2025-04-18","Germany","Student",4.9,60,66,
+207,"2025-04-18","Senegal","Student",12.4,89,88,"Good explanations and a friendly learning community but the project was worth the effort."
+208,"2025-04-18","Germany","Teacher",6.4,66,67,"The internet connection failed during the online session but the project was worth the effort."
+209,"2025-04-18","Nigeria","Student",6,73,64,"Good explanations and a friendly learning community especially in the second week."
+210,"2025-04-19","Brazil","Student",3,56,56,"The charts lesson improved my confidence with data but the project was worth the effort."
+211,"2025-04-20","Brazil","Researcher",2.4,36,50,"The pace was too fast for beginners but the project was worth the effort."
+212,"2025-04-20","Germany","Student",6.9,75,69,"The software installation was difficult and slow for people who are new to statistics."
+213,"2025-04-20","Germany",,2.8,41,50,"The software installation was difficult and slow for people who are new to statistics."
+214,"2025-04-20","Brazil","Student",6.3,81,80,
+215,"2025-04-21","Brazil","Researcher",6.9,77,85,
+216,"2025-04-21","Nigeria","Student",2.9,48,40,
+217,"2025-04-22","Germany",,5.9,77,76,
+218,"2025-04-22","Senegal","Researcher",6.8,66,79,"I enjoyed the practical exercises with real data especially in the second week."
+219,"2025-04-22","Germany","Student",5.5,81,80,
+220,"2025-04-22","Brazil","Teacher",2.7,44,35,"The software installation was difficult and slow especially in the second week."
+221,"2025-04-23","Nigeria","Student",8,62,68,"Good explanations and a friendly learning community and I would like more examples."
+222,"2025-04-23","Brazil","Teacher",3.3,46,65,"The software installation was difficult and slow during the group work."
+223,"2025-04-23","Nigeria","Student",8.1,79,70,"Good explanations and a friendly learning community but the project was worth the effort."
+224,"2025-04-23","Nigeria","Teacher",1.4,44,51,
+225,"2025-04-23","Senegal","Researcher",5,57,56,
+226,"2025-04-23","Germany","Teacher",1.2,40,57,
+227,"2025-04-24","Senegal","Teacher",2.7,56,69,"Good explanations and a friendly learning community and I would like more examples."
+228,"2025-04-24","Senegal","Student",1.8,51,57,"Good explanations and a friendly learning community."
+229,"2025-04-24","Germany","Teacher",3.9,61,68,
+230,"2025-04-24","Germany","Student",5.4,58,62,
+231,"2025-04-24","Nigeria","Student",2.4,54,77,
+232,"2025-04-24","Nigeria","Student",5.7,85,89,
+233,"2025-04-25","Germany","Student",4.4,53,47,"The internet connection failed during the online session and I would like more examples."
+234,"2025-04-25","Senegal","Student",7.5,100,79,"I was confused by the lesson on probability and I would like more examples."
+235,"2025-04-25","Nigeria","Researcher",3.6,67,66,"I enjoyed the practical exercises with real data but the project was worth the effort."
+236,"2025-04-25","Senegal","Student",1.6,33,41,"The pace was too fast for beginners for people who are new to statistics."
+237,"2025-04-26","Senegal","Student",4.1,50,59,
+238,"2025-04-26","Nigeria","Student",5.1,63,62,
+239,"2025-04-26","Brazil","Teacher",5.7,69,65,
+240,"2025-04-27","Germany","Teacher",2.5,42,59,"I was confused by the lesson on probability especially in the second week."

@@ -1,0 +1,46 @@
+:root { --ink: #191919; --muted: #666; --line: #e3e3e3; --accent: #2370cd; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #fff;
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+nav { position: fixed; top: 0; left: 0; bottom: 0; width: 230px; padding: 28px 20px;
+  border-right: 1px solid var(--line); overflow-y: auto; font-size: 15px; }
+nav ul { list-style: none; margin: 10px 0 0; padding: 0; }
+nav a { display: block; padding: 5px 0; color: var(--muted); text-decoration: none; }
+nav a:hover, nav a:focus { color: var(--accent); }
+main { margin-left: 230px; padding: 32px 40px 80px; max-width: 1060px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+header p { color: var(--muted); margin: 0; }
+h2 { font-size: 22px; margin: 48px 0 12px; scroll-margin-top: 20px; }
+section { scroll-margin-top: 20px; }
+.facts { padding-left: 20px; }
+figure { margin: 20px 0 28px; }
+figure img { width: 100%; height: auto; display: block; }
+.table { margin: 24px 0; }
+.caption { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between;
+  align-items: center; font-weight: 600; margin-bottom: 6px; }
+.caption input { font: inherit; font-weight: 400; font-size: 14px; padding: 5px 9px;
+  border: 1px solid #aaa; border-radius: 5px; }
+.scroll { overflow-x: auto; }
+.scroll.long { max-height: 420px; overflow-y: auto; border-bottom: 1px solid var(--line); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { position: sticky; top: 0; background: #fff; text-align: left; border-bottom: 2px solid #bbb; }
+th button { font: inherit; font-weight: 600; background: none; border: 0; padding: 7px 10px 7px 0;
+  cursor: pointer; color: inherit; text-align: inherit; white-space: nowrap; }
+th[aria-sort=ascending] button::after { content: " \25B2"; font-size: 10px; }
+th[aria-sort=descending] button::after { content: " \25BC"; font-size: 10px; }
+td { padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); vertical-align: top;
+  overflow-wrap: anywhere; min-width: 60px; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+th.num button { padding: 7px 10px; }
+td.num { padding: 6px 10px; }
+@media (max-width: 820px) {
+  nav { position: static; width: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 16px 20px; }
+  nav li { display: inline-block; margin-right: 16px; }
+  main { margin-left: 0; padding: 24px 20px 60px; }
+}
+@media print {
+  nav, .caption input { display: none; }
+  main { margin: 0; padding: 0; max-width: none; }
+  .scroll.long { max-height: none; }
+  figure, tr { break-inside: avoid; }
+}
